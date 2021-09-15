@@ -6,7 +6,7 @@ List of risks:
 3. External Risks: With the rapidly growing nature of the crypto world, we have to consider the potential unpredictability of developing a product in this field. We will mitigate this risk by making sure we practice good business practices. One of our founders is solely responsible for the role of business analyst and he will focus on the market and our presence. 
 
 Model storming diagrams: 
-
+[Pictures](https://docs.google.com/document/d/1O5TqBY5MeXuVZKeROTxxMLG7P0BsQS4yLuQLANcHAqg/edit?usp=sharing)
 
 Responses to feedback: 
 1. What is NFT art?: NFT generative art is when a block of code randomly creates a unique work of art. This art can only be owned by the person who chooses to mint, which is what makes it so valuable. Minting is the action of running the code to generate the NFT and turn it into a part of the Ethereum blockchain. 
