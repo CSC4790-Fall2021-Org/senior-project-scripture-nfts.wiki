@@ -25,4 +25,4 @@ Tech stack:
 2. React native: Used to allow minting
 
 Release 1 Retrospective:
-1. 
+1. We think the creation of the UX design framework 
