@@ -29,4 +29,4 @@ Release 1 Retrospective:
 
 2. Another thing that went well was communication with our sponsors in gaining insight on their ideal design and interface for the site.
 
-3. We think we need to communicate with our sponsors before beginning new work next time. This will make the process more efficient by completing work correctly the first time
+3. We think we need to communicate with our sponsors before beginning new work next time. This will make the process more efficient by completing work correctly the first time.
