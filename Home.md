@@ -24,3 +24,5 @@ Tech stack:
 
 2. React native: Used to allow minting
 
+Release 1 Retrospective:
+1. 
