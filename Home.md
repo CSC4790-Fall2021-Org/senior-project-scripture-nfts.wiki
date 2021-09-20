@@ -25,6 +25,8 @@ Tech stack:
 2. React native: Used to allow minting
 
 Release 1 Retrospective:
-1. We think the creation of the UX design framework went well because it has successfully prepared us to begin coding
+1. We think the creation of the UX design framework went well because it has successfully prepared us to begin coding.
+
 2. Another thing that went well was communication with our sponsors in gaining insight on their ideal design and interface for the site.
-3. 
+
+3. We think we need to communicate with our sponsors before beginning new work next time. This will make the process more efficient by completing work correctly the first time
